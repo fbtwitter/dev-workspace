@@ -12,6 +12,25 @@ Dev/
 └── README.md
 ```
 
+## Getting Started
+
+1. Click **"Use this template"** on GitHub to generate a fresh copy, or clone it directly:
+   ```bash
+   git clone https://github.com/fbtwitter/dev-workspace.git Dev
+   ```
+
+2. **Remove the `.git` folder** right after — this keeps your workspace clean and prevents accidental pushes or git conflicts with the original template:
+   ```bash
+   cd Dev
+   rm -rf .git
+   ```
+
+3. That's it. The folder is now yours — no version tracking, no upstream conflicts.
+
+> If you skip step 2, any `git` command inside `Dev/` will still point to the template repo. You could accidentally push personal files or run into branch conflicts down the line.
+
+---
+
 ## Conventions
 
 - **projects/** — real work lives here; each subfolder is its own git repo
